@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- ประกาศว่าเป็นเอกสาร HTML5 -->
+
+<html lang="en">
+<!-- แท็กหลักของหน้าเว็บทั้งหมด
+     lang="en" ระบุภาษาหลักเป็นภาษาอังกฤษ -->
+
+<head>
+    <!-- ส่วนกำหนดข้อมูลพื้นฐานของหน้าเว็บ -->
+
+    <meta charset="UTF-8">
+    <!-- กำหนดชุดอักขระเป็น UTF-8
+         รองรับภาษาไทย -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- รองรับการแสดงผลบนมือถือ (Responsive) -->
+
+    <title>Homework 2.2</title>
+    <!-- ชื่อหน้าเว็บ -->
+
+    <link rel="stylesheet" href="styleHw2.2.css">
+    <!-- เชื่อมไฟล์ CSS สำหรับตกแต่งหน้าเว็บ -->
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+    <!-- โหลดฟอนต์ Material Symbols (ไอคอนของ Google) -->
+</head>
+
+<body>
+
+    <!-- ================= Navigation Bar ================= -->
+    <nav>
+        <!-- แถบนำทางด้านบน -->
+
+        <div class="menu">Gmail</div>
+        <!-- เมนูลิงก์ Gmail -->
+
+        <div class="menu">ค้นรูป</div>
+        <!-- เมนูค้นหารูป -->
+
+        <div class="material-symbols-outlined">apps</div>
+        <!-- ไอคอนเมนูแอป (9 จุด) -->
+
+        <div class="profile" title="Profile"></div>
+        <!-- รูปโปรไฟล์ผู้ใช้
+             title ใช้แสดงข้อความเมื่อเอาเมาส์ชี้ -->
+    </nav>
+
+    <!-- ================= Main Content ================= -->
+    <div class="container">
+        <!-- container หลัก
+             มักจัด layout ด้วย Flexbox หรือ Grid
+             ให้คล้ายหน้า Google -->
+
+        <div class="GOOGLE"></div>
+        <!-- โลโก้ Google
+             ปกติจะใส่รูปผ่าน CSS (background-image) -->
+
+        <div class="search">
+            <!-- กล่องค้นหา -->
+
+            <span class="material-symbols-outlined">search</span>
+            <!-- ไอคอนแว่นขยาย -->
+
+            <input 
+                type="text"
+                name="search"
+                id="login"
+                placeholder=""
+                minlength="0"
+                maxlength="30"
+            />
+            <!-- ช่องกรอกข้อความค้นหา
+                 จำกัดความยาวไม่เกิน 30 ตัวอักษร -->
+
+            <span class="material-symbols-outlined">keyboard</span>
+            <!-- ไอคอนคีย์บอร์ด -->
+
+            <span class="material-symbols-outlined">mic</span>
+            <!-- ไอคอนไมโครโฟน (ค้นหาด้วยเสียง) -->
+        </div>
+
+        <div class="buttons">
+            <!-- กลุ่มปุ่มค้นหา -->
+
+            <div class="box1">ค้นหาด้วย Google</div>
+            <!-- ปุ่มค้นหาปกติ -->
+
+            <div class="box2">ดีใจจัง ค้นแล้วเจอเลย</div>
+            <!-- ปุ่ม Lucky Search (แนวเดียวกับ I'm Feeling Lucky) -->
+        </div>
+
+        <div class="box3">
+            <!-- ส่วนเลือกภาษา -->
+
+            แสดง Google ใน: 
+            <span class="en">English</span>
+            <!-- ลิงก์เปลี่ยนภาษา -->
+        </div>
+    </div>
+
+</body>
+</html>

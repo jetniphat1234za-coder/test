@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- ประกาศชนิดเอกสารเป็น HTML5 -->
+
+<html lang="en">
+<!-- แท็กหลักของเอกสาร HTML
+     lang="en" ระบุว่าภาษาหลักเป็นภาษาอังกฤษ -->
+
+<head>
+    <!-- ส่วนข้อมูลพื้นฐานของหน้าเว็บ -->
+
+    <meta charset="UTF-8">
+    <!-- กำหนดชุดอักขระเป็น UTF-8
+         รองรับภาษาไทยและอักขระพิเศษ -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ทำให้เว็บแสดงผลเหมาะสมบนมือถือ (Responsive) -->
+
+    <title>Flexbox</title>
+    <!-- ชื่อหน้าเว็บที่แสดงบนแท็บเบราว์เซอร์ -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- เชื่อมไฟล์ CSS ภายนอก
+         ใช้กำหนด Flexbox layout -->
+</head>
+
+<body>
+    <!-- ================= ส่วนที่ 1: Flexbox Container ================= -->
+
+    <div class="container">
+        <!-- container มักถูกกำหนด display: flex
+             เพื่อจัดเรียง item ภายใน -->
+
+        <div class="item">Logo</div>
+        <!-- item ตัวที่ 1
+             ใช้ทดสอบการจัดเรียงแบบ flex
+             แสดงข้อความ Logo -->
+
+        <div class="item">Box2</div>
+        <!-- item ตัวที่ 2 -->
+
+        <div class="item box3">Box3</div>
+        <!-- item ตัวที่ 3
+             มี class เพิ่มคือ box3
+             ใช้กำหนด style พิเศษเฉพาะกล่องนี้ -->
+
+        <div class="item">Box4</div>
+        <!-- item ตัวที่ 4 -->
+    </div>
+
+    <!-- ================= ส่วนที่ 2: Navigation Bar ================= -->
+
+    <nav>
+        <!-- nav ใช้แทนแถบนำทางของเว็บไซต์
+             มักใช้ flexbox จัดตำแหน่งแนวนอน -->
+
+        <div class="logo">Logo</div>
+        <!-- โลโก้เว็บไซต์
+             มักจัดไว้ด้านซ้าย -->
+
+        <div class="menu">
+            <!-- กล่องเมนู
+                 มักใช้ flex เพื่อเรียงเมนูแนวนอน -->
+
+            <div>Menu1</div>
+            <!-- เมนูรายการที่ 1 -->
+
+            <div>Menu2</div>
+            <!-- เมนูรายการที่ 2 -->
+        </div>
+
+        <div class="login">Login</div>
+        <!-- ปุ่ม Login
+             มักจัดไว้ด้านขวาของ nav -->
+    </nav>
+
+</body>
+</html>

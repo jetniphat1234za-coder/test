@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+main {
+    border: 0.2em solid #000000;
+    margin: 30vh auto ;
+    max-width: 450px;
+    background: rgb(184, 228, 242 );
+    border-radius: 0.5em;
+    box-shadow: 2px 2px 2px black;
+}
+h2 {
+    padding: 0.5em;
+    font-size: 1.4rem;
+    
+}
+
+label, input {
+    width: 95%;
+    padding: 0.5em;
+    
+    font-size: 1.4rem;
+}
+input {
+    width: 95%;
+    padding: 0.5em;
+    margin: 0.2em 0.5em;
+    font-size: 1.4rem;
+}
+
+
+.submitGroup
+{
+  text-align: center;
+}
+button {
+    padding: 0.5em;
+    margin-top: 1em;
+    background: rgb(165, 242, 165);
+    border-radius: 0.5em;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+button:hover {
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    scale: 2;
+    rotate: 5deg;
+}
+.btnSubmit {
+    background: rgb(100, 242, 100);
+    margin-bottom: 1em;
+    
+}
+
+.btnReset {
+    background: rgb(242, 100, 100);
+
+}

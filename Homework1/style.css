@@ -1,0 +1,261 @@
+* {
+    margin: 0;                 
+    /* ลบ margin เริ่มต้นของทุก element */
+
+    padding: 0;                
+    /* ลบ padding เริ่มต้น */
+
+    box-sizing: border-box;    
+    /* ทำให้ width/height รวม padding + border
+       คำนวณขนาดง่าย ไม่บาน */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* กำหนดฟอนต์หลักของหน้าเว็บ */
+
+    background-color: #8a3b3b;
+    /* สีพื้นหลังหลัก */
+
+    color: #000000;
+    /* สีตัวอักษร */
+
+    /* line-height: 1.6; */
+    /* ปรับระยะห่างบรรทัด (ถูก comment ไว้) */
+
+    padding: 10px;
+    /* ระยะห่างรอบเนื้อหา */
+
+    display: flex;
+    /* ใช้ Flexbox ทั้งหน้าเว็บ */
+
+    flex-direction: column;
+    /* เรียงแนวตั้ง (Header → Main → Footer) */
+
+    min-height: 100vh;
+    /* ความสูงขั้นต่ำเต็มหน้าจอ */
+}
+
+header {
+    display: flex;
+    /* ใช้ Flexbox สำหรับ header */
+
+    justify-content: space-between;
+    /* กระจายซ้าย-กลาง-ขวา */
+
+    align-items: center;
+    /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+
+    background-color: rgb(246, 112, 63);
+    /* สีพื้นหลัง header */
+
+    padding: 40px;
+    /* ระยะห่างภายใน */
+
+    border-radius: 10px;
+    /* มุมโค้ง */
+
+    border: 3px solid #040404;
+    /* เส้นขอบ */
+
+    margin-bottom: 20px;
+    /* ระยะห่างด้านล่าง */
+
+    box-shadow: inset 0 0 5px black;
+    /* เงาด้านใน */
+
+    font-size: 30px;
+    /* ขนาดตัวอักษร */
+}
+
+.logo {
+    font-size: 30px;
+    /* ขนาดตัวอักษรโลโก้ */
+
+    font-weight: bold;
+    /* ตัวหนา */
+
+    text-transform: lowercase;
+    /* แปลงเป็นตัวพิมพ์เล็กทั้งหมด */
+}
+
+nav {
+    display: flex;
+    /* จัดเมนูเรียงแนวนอน */
+
+    gap: 20px;
+    /* ระยะห่างระหว่างเมนู */
+}
+
+nav a {
+    text-decoration: none;
+    /* เอาเส้นใต้ลิงก์ออก */
+
+    color: #000000;
+    /* สีตัวอักษรลิงก์ */
+
+    font-weight: 500;
+    /* ความหนาปานกลาง */
+}
+
+nav a:hover {
+    color: lightskyblue;
+    /* เปลี่ยนสีเมื่อ hover */
+
+    transform: translateY(-10px);
+    /* ขยับลิงก์ขึ้นเล็กน้อย */
+}
+
+.help {
+    color: black;
+    /* สีข้อความ */
+
+    text-decoration: none;
+    /* เอาเส้นใต้ลิงก์ออก */
+
+    font-weight: bold;
+    /* ตัวหนา */
+}
+
+.help:hover {
+    color: lightskyblue;
+    /* เปลี่ยนสีเมื่อ hover */
+
+    transform: translateY(-10px);
+    /* ขยับขึ้น */
+}
+
+main {
+    margin-bottom: 0;
+
+    flex: 1 0 auto;
+    /* ให้ main ขยายกินพื้นที่ที่เหลือ */
+
+    display: flex;
+    /* ใช้ Flexbox */
+
+    flex-direction: column;
+    /* เรียงเป็นแนวตั้ง */
+
+    gap: 10px;
+    /* ระยะห่างระหว่างแถว */
+
+    min-height: 0;
+    /* ป้องกัน overflow ใน flex */
+}
+
+.row1 {
+    display: flex;
+    /* ใช้ Flexbox */
+
+    gap: 20px;
+    /* ระยะห่างระหว่าง box */
+
+    margin-bottom: 20px;
+
+    align-items: stretch;
+    /* ให้ box สูงเท่ากัน */
+
+    flex: 1.6;
+    /* สัดส่วนความสูงของแถว */
+}
+
+.row2 {
+    display: flex;
+    /* ใช้ Flexbox */
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+
+    align-items: stretch;
+
+    flex: 1.6;
+}
+
+.box {
+    border:  3px solid #000000;
+    /* เส้นขอบกล่อง */
+
+    border-radius: 10px;
+    /* มุมโค้ง */
+
+    padding: 40px;
+    /* ระยะห่างด้านใน */
+
+    background-color: white;
+
+    display: flex;
+    /* ใช้ Flexbox ภายในกล่อง */
+
+    align-items: center;
+    /* จัดข้อความกึ่งกลางแนวตั้ง */
+
+    justify-content: center;   
+    /* จัดข้อความกึ่งกลางแนวนอน */
+
+    box-shadow: inset 0 0 5px black;
+    /* เงาด้านใน */
+
+    font-size: 80px;
+    /* ขนาดตัวเลข */
+
+    font-weight: bold;
+
+    color: #ff9900;
+    /* สีตัวอักษร */
+
+    flex: 1;
+    /* ขยายเท่า ๆ กัน */
+
+    background-color: rgb(236, 241, 176);
+    /* สีพื้นหลังจริง */
+
+    cursor: pointer;
+    /* เปลี่ยนเมาส์เป็นมือ */
+
+    min-height: 0;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    /* ขยับกล่องขึ้นเมื่อ hover */
+}
+
+.box4 {
+    flex: 2.5;
+    /* box4 กว้างกว่ากล่องอื่น */
+}
+
+footer {
+    display: flex;
+    /* ใช้ Flexbox */
+
+    justify-content: space-between;
+    /* จัดซ้าย-ขวา */
+
+    align-items: center;
+    /* กึ่งกลางแนวตั้ง */
+
+    background-color: rgb(246, 112, 63);
+    /* สีพื้นหลัง footer */
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    border: 3px solid #040404;
+
+    margin-bottom: 20px;
+
+    box-shadow: inset 0 0 5px black;
+
+    font-size: 30px;
+}
+
+.footer-content {
+    font-size: 30px;
+    /* ขนาดตัวอักษร footer */
+
+    font-weight: bold;
+}

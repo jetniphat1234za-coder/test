@@ -1,0 +1,122 @@
+<!doctype html>
+<!-- ประกาศชนิดเอกสารเป็น HTML5 -->
+
+<html lang="en">
+<!-- โครงสร้างหลักของหน้าเว็บ
+     lang="en" ระบุว่าภาษาหลักเป็นภาษาอังกฤษ -->
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- กำหนดชุดอักขระเป็น UTF-8
+       รองรับอักขระพิเศษและหลายภาษา -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ทำให้หน้าเว็บแสดงผลได้ดีบนมือถือ (Responsive) -->
+
+  <title>IKEA</title>
+  <!-- ชื่อหน้าเว็บ (แสดงบนแท็บเบราว์เซอร์) -->
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- เชื่อมไฟล์ CSS หลักของงาน -->
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+    rel="stylesheet"
+  />
+  <!-- โหลดฟอนต์ Bebas Neue
+       มักใช้กับโลโก้หรือข้อความใหญ่ -->
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- container หลัก
+         โดยปกติจะใช้ Grid หรือ Flex
+         เพื่อแบ่ง layout ทั้งหน้า -->
+
+    <!-- ===================== MAIN SECTION (ฝั่งซ้าย) ===================== -->
+    <div class="main">
+      <!-- ส่วนหลักของหน้า (Hero Section)
+           มักมีภาพพื้นหลัง + โลโก้ + Call to Action -->
+
+      <div class="logo">
+        IKEA
+        <span class="trademark">®</span>
+      </div>
+      <!-- โลโก้ IKEA
+           ใช้ span แยก ® ออกมา
+           เพื่อจัดตำแหน่ง/ขนาดด้วย CSS ได้ง่าย -->
+
+      <div class="footer">
+        <!-- ส่วนเนื้อหาด้านล่างของ main
+             (ไม่ใช่ footer ของทั้งเว็บ) -->
+
+        <div class="text">
+          Go shopping on your local site
+        </div>
+        <!-- ข้อความเชิญชวน (Call to Action) -->
+
+        <div class="arrow">
+          <!-- กล่องไอคอนลูกศร -->
+
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="white"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <!-- SVG วาดลูกศรชี้ลง
+                 ใช้แทน icon font
+                 ข้อดีคือคมทุกขนาด -->
+
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <!-- เส้นตรงแนวตั้ง -->
+
+            <polyline points="19 12 12 19 5 12"></polyline>
+            <!-- หัวลูกศร -->
+          </svg>
+        </div>
+
+        <div class="search">
+          <!-- กล่องปุ่มนำทาง -->
+
+          <div class="go">Go to</div>
+          <!-- ปุ่มด้านซ้าย -->
+
+          <div class="ikea">ikea.us</div>
+          <!-- ปุ่มด้านขวา
+               ปกติจะจัดซ้อนหรือชิดกันด้วย CSS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== RIGHT SIDE MENUS ===================== -->
+
+    <div class="today">
+      <p>IKEA Today</p>
+    </div>
+    <!-- เมนูด้านขวา ช่องที่ 1 -->
+
+    <div class="about">
+      <p>About IKEA</p>
+    </div>
+    <!-- เมนูด้านขวา ช่องที่ 2 -->
+
+    <div class="museum">
+      <p>IKEA Museum</p>
+    </div>
+    <!-- เมนูด้านขวา ช่องที่ 3 -->
+
+    <div class="H22">
+      <p>IKEA at H22</p>
+    </div>
+    <!-- เมนูด้านขวา ช่องที่ 4 -->
+
+  </div>
+
+</body>
+</html>

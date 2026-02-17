@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* รีเซ็ตค่าเริ่มต้นทั้งหมด
+       box-sizing ช่วยให้คำนวณขนาดง่าย */
+}
+
+.container {
+    padding: 0.5em;             
+    /* ระยะห่างด้านใน container */
+
+    border: 4px solid black;    
+    /* เส้นขอบ container */
+
+    display: grid;              
+    /* ใช้ CSS Grid Layout */
+
+    min-height: 100vh;          
+    /* ความสูงขั้นต่ำเต็มหน้าจอ */
+
+    grid-template-columns: repeat(4, 1fr);
+    /* แบ่งเป็น 4 คอลัมน์เท่า ๆ กัน */
+
+    gap: 1em;                   
+    /* ระยะห่างระหว่างกล่อง */
+}
+
+/* ❗ หมายเหตุ
+   โค้ดด้านล่างนี้:
+   div {
+       border: 4px solid black;
+   }
+   จะใช้ได้ใน SCSS แต่ ❌ ใช้ไม่ได้ใน CSS ปกติ
+   ถ้าเป็น CSS ธรรมดา ต้องเขียนแบบนี้แทน:
+
+   .container > div {
+       border: 4px solid black;
+   }
+*/
+
+/* ======================
+   การจัดตำแหน่งกล่องด้วย Grid
+   ====================== */
+
+.box1 {
+    grid-column: 1 / 3;
+    /* กินคอลัมน์ที่ 1 ถึงก่อนคอลัมน์ 3 (กว้าง 2 ช่อง) */
+
+    min-height: 7em;
+}
+
+.box2 {
+    grid-column: 3 / 5;
+    /* กินคอลัมน์ที่ 3 ถึง 4 */
+}
+
+.box3 {
+    grid-column: 1 / 3;
+    /* เหมือน box1 */
+
+    min-height: 7em;
+}
+
+.box4 {
+    grid-column: 3 / 4;
+    /* อยู่คอลัมน์ที่ 3 */
+}
+
+.box5 {
+    grid-column: 4 / 5;
+    /* อยู่คอลัมน์ที่ 4 */
+}
+
+.box6 {
+    grid-column: 1 / 2;
+    /* อยู่คอลัมน์แรก */
+
+    min-height: 7em;
+}
+
+.box7 {
+    grid-column: 2 / 3;
+    /* อยู่คอลัมน์ที่ 2 */
+}
+
+.box8 {
+    grid-column: 1 / 2;
+    /* อยู่คอลัมน์แรก */
+
+    min-height: 4rem;
+}
+
+.box9 {
+    grid-column: 1 / 2;
+    /* อยู่คอลัมน์แรก */
+
+    min-height: 7em;
+}
+
+.box10 {
+    grid-column: 2 / 3;
+    /* อยู่คอลัมน์ที่ 2 */
+
+    grid-row: 4 / span 2;
+    /* เริ่มแถวที่ 4 และกินพื้นที่ลงมาอีก 2 แถว */
+}
+
+.box11 {
+    grid-column: 3 / 5;
+    /* กินคอลัมน์ที่ 3 ถึง 4 */
+
+    grid-row: 3 / 6;
+    /* เริ่มแถวที่ 3 ถึงแถวที่ 5 */
+}

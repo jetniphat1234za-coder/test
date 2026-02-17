@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!-- ประกาศว่าใช้มาตรฐาน HTML5 -->
+
+<html lang="en">
+<!-- กำหนดภาษาหลักของหน้าเว็บเป็นภาษาอังกฤษ -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- รองรับตัวอักษรทุกภาษา (ป้องกันภาษาเพี้ยน) -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ทำให้เว็บ Responsive ปรับตามขนาดหน้าจอมือถือ -->
+
+    <title>Responsive Example</title>
+    <!-- ชื่อแท็บบน Browser -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- เชื่อมไฟล์ CSS ภายนอก -->
+</head>
+
+<body>
+<!-- ส่วนเนื้อหาทั้งหมดของเว็บ -->
+
+    <!-- ===== NAVBAR ===== -->
+    <nav>
+        <!-- แถบนำทางด้านบน -->
+
+        <img class="logo"
+             src="https://cdn-icons-png.flaticon.com/128/5841/5841712.png"
+             width="70"
+             alt="cat logo">
+        <!-- โลโก้เว็บไซต์ -->
+        <!-- src = ลิงก์รูปภาพ -->
+        <!-- width = กำหนดขนาด -->
+        <!-- alt = ข้อความสำรองกรณีรูปไม่โหลด -->
+
+        <!-- เมนูด้านขวา -->
+        <span class="right">
+            <!-- ใช้ class right เพื่อควบคุม layout ด้วย CSS -->
+
+            <span>Home</span>
+            <span>Service</span>
+            <span>Contact</span>
+            <!-- แต่ละ span คือเมนู -->
+        </span>
+
+        <!-- ปุ่ม hamburger (เมนู 3 ขีด สำหรับมือถือ) -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <!-- 3 span นี้คือ 3 เส้นของ hamburger -->
+        </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+
+        <!-- Section ข้อความที่ 1 -->
+        <section>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit...
+        </section>
+
+        <!-- Section ข้อความที่ 2 -->
+        <section>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit...
+        </section>
+
+        <!-- ===== ส่วน Card Layout ===== -->
+        <div class="container">
+            <!-- กล่องรวม card ทั้งหมด -->
+
+            <!-- Card 1 -->
+            <div class="card">
+                <h1>Cat Memory</h1>
+                <!-- หัวข้อการ์ด -->
+
+                <img src="https://images.unsplash.com/photo-1604916287784-c324202b3205?q=80&w=627&auto=format&fit=crop"
+                     alt="Cat">
+                <!-- รูปภาพแมว -->
+
+                <span>Lorem ipsum dolor sit amet.</span>
+                <!-- ข้อความใต้รูป -->
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <h1>Cat Memory</h1>
+                <img src="https://images.unsplash.com/photo-1604916287784-c324202b3205?q=80&w=627&auto=format&fit=crop"
+                     alt="Cat">
+                <span>Lorem ipsum dolor sit amet.</span>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <h1>Cat Memory</h1>
+                <img src="https://images.unsplash.com/photo-1604916287784-c324202b3205?q=80&w=627&auto=format&fit=crop"
+                     alt="Cat">
+                <span>Lorem ipsum dolor sit amet.</span>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <h1>Cat Memory</h1>
+                <img src="https://images.unsplash.com/photo-1604916287784-c324202b3205?q=80&w=627&auto=format&fit=crop"
+                     alt="Cat">
+                <span>Lorem ipsum dolor sit amet.</span>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card">
+                <h1>Cat Memory</h1>
+                <img src="https://images.unsplash.com/photo-1604916287784-c324202b3205?q=80&w=627&auto=format&fit=crop"
+                     alt="Cat">
+                <span>Lorem ipsum dolor sit amet.</span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        copyright © 2026 Responsive
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // เลือก element ที่มี class "hamburger"
+        const hamburger = document.querySelector('.hamburger');
+
+        // เลือก element ที่มี class "right" (เมนูด้านขวา)
+        const rightMenu = document.querySelector('.right');
+        
+        // เพิ่ม event listener เมื่อคลิก hamburger
+        hamburger.addEventListener('click', () => {
+
+            // toggle class "active" ให้ hamburger
+            // ถ้ามีอยู่แล้วจะลบ ถ้ายังไม่มีจะเพิ่ม
+            hamburger.classList.toggle('active');
+
+            // toggle class "active" ให้เมนูด้านขวา
+            // ใช้สำหรับเปิด/ปิดเมนูในมือถือ
+            rightMenu.classList.toggle('active');
+        });
+        
+        // เลือกทุก span ภายใน .right (เมนูแต่ละตัว)
+        document.querySelectorAll('.right span').forEach(link => {
+
+            // เพิ่ม event เมื่อคลิกเมนู
+            link.addEventListener('click', () => {
+
+                // ลบ class active ออกจาก hamburger
+                hamburger.classList.remove('active');
+
+                // ลบ class active ออกจากเมนู
+                // ทำให้เมนูปิดหลังจากกดเลือก
+                rightMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>

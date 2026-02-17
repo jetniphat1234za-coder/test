@@ -1,0 +1,91 @@
+*{
+    margin: 0;       /* ลบ margin เริ่มต้นของทุก element */
+    padding: 0;      /* ลบ padding เริ่มต้น */
+}
+
+.container{
+    display: flex;               /* เปิดใช้งาน Flexbox */
+    justify-content: start;      /* จัดเรียงตามแกนหลัก (main axis) ชิดจุดเริ่มต้น */
+    align-items: start;          /* จัดเรียงตามแกนรอง (cross axis) ชิดด้านบน */
+    align-content: start;        /* จัดตำแหน่งแต่ละแถวเมื่อมี wrap */
+    background: lightgrey;       /* สีพื้นหลัง */
+    height: 100vh;               /* ความสูงเต็มหน้าจอ */
+
+    flex-direction: row;         /* เรียงแนวนอน (ค่าเริ่มต้น) */
+    flex-wrap: wrap;             /* อนุญาตให้ขึ้นบรรทัดใหม่ */
+
+    flex-flow: column wrap;      
+    /* shorthand ของ flex-direction + flex-wrap
+       บรรทัดนี้ override ข้างบน
+       ผลลัพธ์จริง = เรียงแนวตั้ง และสามารถ wrap ได้ */
+
+    gap: 0.5em;                  /* ระยะห่างระหว่าง item */
+}
+
+.item{
+    background: lightyellow;     /* สีพื้นหลัง item ปกติ */
+    padding: 1em;                /* ช่องว่างด้านใน */
+    margin: 0.5em;               /* ช่องว่างรอบนอก */
+}
+
+.item:first-child{
+    background: lightblue;       /* เปลี่ยนสี item ตัวแรก */
+}
+
+.item:nth-child(2){
+    background: lightblue;       /* เปลี่ยนสี item ตัวที่ 2 */
+
+    flex-grow: 2;                
+    /* ให้ขยายพื้นที่เป็น 2 เท่าของ item ปกติ */
+
+    flex-shrink: 0;              
+    /* ห้ามย่อขนาดแม้พื้นที่ไม่พอ */
+
+    align-self: stretch;         
+    /* ยืดเต็มแกนรอง (เต็มความสูง/กว้างของ container) */
+}
+
+.box3{
+    flex-grow: 3;                
+    /* item นี้ขยายได้มากที่สุด (3 เท่า) */
+}
+
+.item:last-child{
+    background: green;           /* เปลี่ยนสี item ตัวสุดท้าย */
+    font-size: 2rem;             /* ขนาดตัวอักษรใหญ่ขึ้น */
+}
+
+nav{
+    display: flex;               /* เปิด Flexbox สำหรับ navbar */
+    justify-content: space-between; 
+    /* กระจายซ้าย-กลาง-ขวา */
+    background: powderblue;      /* สีพื้นหลัง */
+    padding: 1em;                /* ช่องว่างภายใน */
+}
+
+.menu{
+    display: flex;               /* เรียงเมนูแนวนอน */
+    gap: 1em;                    /* ระยะห่างระหว่างเมนู */
+} 
+
+.nav{
+    display: flex;               /* (ยังไม่ถูกใช้ใน HTML) */
+    border: 2px solid black;     /* เส้นขอบ */
+    background-color: aqua;      /* สีพื้นหลัง */
+    padding: 1em;
+}
+
+.logo{
+    margin-right: auto;          
+    /* ดัน element ถัดไปไปทางขวา */
+}
+
+.menu{
+    display: flex;               /* เขียนซ้ำได้ แต่ไม่จำเป็น */
+    gap: 1em;
+}
+
+.login{
+    margin-left: auto;           
+    /* ดันตัวเองไปชิดขวาสุดของ nav */
+}

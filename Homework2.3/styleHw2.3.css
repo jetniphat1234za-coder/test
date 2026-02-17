@@ -1,0 +1,291 @@
+/* =========================
+   Reset ค่าพื้นฐานทั้งหน้า
+   ========================= */
+
+*{
+    margin: 0;              
+    /* ลบ margin เริ่มต้นของ browser */
+
+    padding: 0;             
+    /* ลบ padding เริ่มต้น */
+
+    box-sizing: border-box; 
+    /* ทำให้ width/height รวม padding + border
+       ป้องกันปัญหาขนาดเกิน */
+
+    text-shadow: 1px 2px 0 black;
+    /* ใส่เงาข้อความให้ทุก element
+       (หมายเหตุ: มีผลกับทั้งหน้า อาจหนักเกินจำเป็น) */
+
+    font-family: "Roboto", sans-serif;
+    /* กำหนดฟอนต์หลัก */
+
+    font-weight: bold;
+    /* ทำให้ตัวอักษรทั้งหมดเป็นตัวหนา */
+}
+
+
+/* =========================
+   Layout หลักของหน้า
+   ========================= */
+
+.container{
+    display: grid;
+    /* ใช้ CSS Grid จัด Layout หลัก */
+
+    width: 100%;
+    /* กว้างเต็มหน้าจอ */
+
+    height: 100vh;
+    /* สูงเต็ม viewport */
+
+    grid-template-columns: 2fr 1fr;
+    /* แบ่ง 2 คอลัมน์
+       ฝั่งซ้ายกว้าง 2 ส่วน
+       ฝั่งขวากว้าง 1 ส่วน */
+
+    grid-template-areas:    
+        "main right"
+        "main right"
+        "main right"
+        "main right";
+    /* กำหนดชื่อพื้นที่ grid
+       main กินเต็มฝั่งซ้ายทุกแถว
+       right อยู่ฝั่งขวาทุกแถว */
+
+    border: 2px solid black;
+    /* เส้นขอบรอบ layout */
+
+    gap:1em;
+    /* ระยะห่างระหว่าง main กับ right */
+
+    padding:2px;
+    /* ระยะห่างด้านใน container */
+}
+
+
+/* =========================
+   ส่วน Main (Hero Section)
+   ========================= */
+
+.main{
+    position: relative;
+    /* ทำให้ element ลูกที่เป็น absolute
+       อิงตำแหน่งจาก main */
+
+    grid-area: main;
+    /* บอกให้ main ไปอยู่พื้นที่ชื่อ main */
+
+    background-image: url("...");
+    /* ใส่ภาพพื้นหลัง */
+
+    background-position: center;
+    /* จัดภาพให้อยู่กลาง */
+
+    background-size: cover;
+    /* ขยายภาพเต็มพื้นที่โดยไม่เสียสัดส่วน */
+}
+
+
+/* =========================
+   โลโก้ IKEA
+   ========================= */
+
+.title{
+    position: absolute;
+    /* วางแบบลอยทับภาพ */
+
+    left: 20%;
+    /* ห่างจากซ้าย 20% ของ main */
+
+    font-family: 'Changa One', sans-serif; 
+    /* ใช้ฟอนต์พิเศษสำหรับคำว่า IKEA */
+
+    color: #FFDA1A;
+    /* สีเหลืองเอกลักษณ์ IKEA */
+
+    text-transform: uppercase; 
+    /* บังคับเป็นตัวพิมพ์ใหญ่ */
+
+    letter-spacing: 5px; 
+    /* เพิ่มระยะห่างตัวอักษร */
+
+    font-size: 16vw;
+    /* ขนาดตัวอักษร 16% ของความกว้างหน้าจอ
+       ทำให้ Responsive อัตโนมัติ */
+
+    font-weight: bold;
+
+    transform: scaleX(1.5);
+    /* ขยายแนวนอน ทำให้ตัวอักษรกว้างขึ้น */
+}
+
+
+/* เครื่องหมาย ® */
+
+.r{
+    position: absolute;
+    /* วางทับภายใน .title */
+
+    right: 0;
+    /* ชิดขวาของ title */
+
+    top: 20%;
+    /* ขยับลงเล็กน้อย */
+
+    font-size: 2rem;
+}
+
+
+/* =========================
+   ข้อความรองใต้โลโก้
+   ========================= */
+
+.message{
+    position: absolute;
+
+    bottom:23%;
+    /* วางห่างจากล่าง 23% */
+
+    left:28%;
+
+    color:white;
+    font-size: 2vw;
+    /* ขนาดตามความกว้างหน้าจอ */
+}
+
+
+/* ไอคอนลูกศร */
+
+.main>:nth-child(3){
+    position: absolute;
+
+    bottom: 19%;
+    /* ต่ำกว่าข้อความ message เล็กน้อย */
+
+    left:30%;
+
+    color: white;
+
+    transform: scale(1.3);
+    /* ขยายไอคอน */
+}
+
+
+/* =========================
+   Sidebar ด้านขวา
+   ========================= */
+
+.right-bar{
+    display: grid;
+    /* ใช้ Grid ภายใน sidebar */
+
+    grid-area:right;
+    /* วางในพื้นที่ right */
+
+    grid-template-rows: repeat(4,1fr);
+    /* แบ่ง 4 แถวเท่า ๆ กัน */
+
+    gap:1em;
+    /* ช่องว่างระหว่างเมนู */
+
+    color: white;
+}
+
+
+/* =========================
+   เมนูแต่ละช่อง
+   ========================= */
+
+.menu1{
+    grid-area: right1;
+    padding: 1em;
+
+    background-image: url("...");
+    background-size: cover;
+    background-position: center;
+}
+
+/* menu2-4 โครงสร้างเหมือนกัน
+   ต่างกันแค่ภาพพื้นหลัง */
+
+/* .menu2{ ... }
+.menu3{ ... }
+.menu4{ ... } */
+
+
+/* =========================
+   ปุ่ม Go to
+   ========================= */
+
+.goto{
+    position: absolute;   
+    bottom: 7%;
+    left: 30%;
+
+    z-index: 2;
+    /* อยู่ด้านหน้าของ ikea-us */
+
+    height: 6vh;          
+    /* สูง 6% ของ viewport */
+
+    padding: 1em;         
+
+    border-radius: 35px 0 0 35px;
+    /* มุมโค้งเฉพาะด้านซ้าย */
+
+    background: #FFDA1A;
+    color: white;
+
+    display: flex;        
+    align-items: center;  
+    /* จัดข้อความกึ่งกลางแนวตั้ง */
+}
+
+
+/* ส่วน ikea.us (พื้นหลังยาว) */
+
+.ikea-us{
+    position: absolute;
+    bottom: 7%;
+    left: 30%;
+
+    z-index: 1;
+    /* อยู่หลัง .goto */
+
+    width:30%;
+    height: 6vh;
+
+    border-radius: 35px;
+    /* โค้งทั้งสองด้าน */
+
+    padding-left: 5.5em;
+    /* ดันข้อความให้ไม่ชน .goto */
+
+    background: hsla(50, 100%, 55%, 0.6);
+    /* สีเหลืองโปร่งใส */
+
+    color: #ffffff;
+    font-size: 17px;
+
+    display: flex;
+    align-items: center;      
+}
+
+
+/* =========================
+   Hover Effects
+   ========================= */
+
+.right-bar>div:hover{
+    cursor: pointer;
+    /* เปลี่ยนเมาส์เป็นรูปมือ */
+
+    box-shadow: 1px 2px 0 black ;
+    /* เพิ่มเงาเมื่อ hover */
+}
+
+.goto,
+.ikea-us:hover{
+    cursor: pointer;
+}

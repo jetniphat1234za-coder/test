@@ -1,0 +1,161 @@
+<!doctype html> 
+<!-- บอก browser ว่าเอกสารนี้ใช้มาตรฐาน HTML5 -->
+
+<html lang="en">
+  <!-- กำหนดภาษาหลักของเว็บเป็นภาษาอังกฤษ -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- รองรับตัวอักษรทุกภาษา (UTF-8 สำคัญมาก ถ้าไม่ใส่อาจแสดงภาษาเพี้ยน) -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ทำให้เว็บ Responsive ปรับขนาดตามหน้าจอมือถือ/แท็บเล็ต -->
+
+    <title>Coc</title>
+    <!-- ชื่อแท็บที่แสดงบน Browser -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- เชื่อมไฟล์ CSS ภายนอกเข้ากับ HTML -->
+    
+  </head>
+
+  <body>
+    <!-- ส่วนเนื้อหาทั้งหมดของเว็บ -->
+
+    <!-- ===== NAVBAR บนสุด ===== -->
+    <nav class="nav">
+      <!-- เมนูนำทางหลัก -->
+
+      <div class="left">
+        <!-- ฝั่งซ้ายของ Navbar (โลโก้ + ชื่อเว็บ) -->
+
+        <img class="logo"
+             src="https://cdn-icons-png.flaticon.com/128/2948/2948025.png"
+             width="40"
+             alt="home">
+        <!-- รูปโลโก้เว็บ -->
+        <!-- src = ลิงก์รูปภาพ -->
+        <!-- width = กำหนดความกว้าง -->
+        <!-- alt = ข้อความสำรองเวลาโหลดรูปไม่ขึ้น -->
+
+        <p>CoC</p>
+        <!-- ชื่อเว็บไซต์ -->
+      </div>
+
+      <div class="right">
+        <!-- ฝั่งขวาของ Navbar (เมนูต่าง ๆ) -->
+
+        <span>HOME</span>
+        <!-- เมนูหน้าแรก -->
+
+        <span>ABOUT</span>
+        <!-- เมนูเกี่ยวกับ -->
+
+        <span>CONTACT</span>
+        <!-- เมนูติดต่อ -->
+      </div>
+
+      <div class="burger" onclick="togglemenu()">
+        <!-- ปุ่มเมนู 3 ขีด สำหรับมือถือ -->
+        <!-- onclick = เรียกฟังก์ชัน JavaScript ตอนคลิก -->
+
+        <div class="line"></div>
+        <!-- ขีดที่ 1 -->
+
+        <div class="line"></div>
+        <!-- ขีดที่ 2 -->
+
+        <div class="line"></div>
+        <!-- ขีดที่ 3 -->
+      </div>
+    </nav>
+
+    <!-- ===== HERO SECTION (ส่วนหัวใหญ่ของเว็บ) ===== -->
+    <section>
+
+      <p class="top">
+        Lorem ipsum dolor
+      </p>
+      <!-- ข้อความเล็กด้านบน -->
+
+      <p class="head">
+        WE ARE THE BEST
+      </p>
+      <!-- หัวข้อหลักของหน้า -->
+
+      <p class="context">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis <br>
+        labore odio magni minima suscipit, cum nostrum laudantium <br>
+        maiores aperiam fugit illum culpa. Asperiores!
+      </p>
+      <!-- คำอธิบาย -->
+      <!-- <br> ใช้ขึ้นบรรทัดใหม่ -->
+
+      <p class="button">
+        Join us now
+      </p>
+      <!-- ปุ่ม (จริง ๆ ควรใช้ <button> จะเหมาะกว่า <p>) -->
+
+    </section>
+
+    <!-- ===== เมนูกลางหน้า ===== -->
+    <nav class="center">
+      <span class="service">SERVICE1</span>
+      <!-- เมนูบริการที่ 1 -->
+
+      <span>SERVICE2</span>
+      <!-- เมนูบริการที่ 2 -->
+
+      <span class="s3">SERVICE3</span>
+      <!-- เมนูบริการที่ 3 -->
+    </nav>
+
+    <!-- ===== ส่วนแสดงรูปภาพ ===== -->
+    <div class="container">
+      <!-- กล่องรวมรูปภาพทั้งหมด -->
+
+      <img class="img"
+           src="https://thumbs.dreamstime.com/b/cozy-home-office-plants-natural-light-bright-airy-room-features-white-desk-computer-bulletin-board-lush-greenery-357972554.jpg"
+           alt="1">
+      <!-- รูปที่ 1 -->
+
+      <img class="img"
+           src="https://images.ctfassets.net/wlzmdirin2hy/4AUzrilMPhfNO9GvhfxGj3/d9f008b1a240711d6e9612c77f3ce537/LX_Chicago74_HOM_Maher_03.jpg?w=3840&q=75"
+           alt="2">
+      <!-- รูปที่ 2 -->
+
+      <img class="img"
+           src="https://cdn.shopify.com/s/files/1/0527/4271/7638/files/Neutral-Bedroom-April-Notes-5_1024x1024.jpg?v=1645112850"
+           alt="3">
+      <!-- รูปที่ 3 -->
+
+      <img class="img"
+           src="https://www.laskasas.com/images/Japandi-Style.jpg"
+           alt="4">
+      <!-- รูปที่ 4 -->
+
+    </div>
+
+  </body>
+
+  <!-- ===== FOOTER ด้านล่างสุด ===== -->
+  <footer>
+
+    <span class="topfoot">
+      Lorem ipsum dolor sit amet
+    </span>
+    <!-- ข้อความหัว Footer -->
+
+    <span class="footline">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora rem atque veritatis voluptatibus ex dolore.
+    </span>
+    <!-- ข้อความรายละเอียด -->
+
+    <span class="copy">
+      Copyright © All Right Reserved
+    </span>
+    <!-- ลิขสิทธิ์ -->
+
+  </footer>
+
+</html>

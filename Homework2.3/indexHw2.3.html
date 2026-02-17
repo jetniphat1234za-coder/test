@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- ประกาศว่าเป็น HTML5 -->
+
+<html lang="en">
+  <!-- โครงสร้างหลักของหน้าเว็บ
+       lang="en" กำหนดภาษาหลักเป็นอังกฤษ -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- รองรับอักขระพิเศษและภาษาไทย -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- รองรับ Responsive บนมือถือ -->
+
+    <title>Homework 2.3</title>
+    <!-- ชื่อหน้าเว็บ -->
+
+    <link rel="stylesheet" href="styleHw2.3.css" />
+    <!-- เชื่อมไฟล์ CSS -->
+
+    <!-- เตรียมเชื่อมต่อ Google Fonts ให้โหลดเร็วขึ้น -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- ฟอนต์ Changa One (น่าจะใช้กับคำว่า IKEA) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ฟอนต์ Roboto (ฟอนต์หลักของเนื้อหา) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ไอคอน Material Symbols -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- container หลัก
+           ปกติจะใช้ Grid หรือ Flex แบ่งซ้าย-ขวา -->
+
+      <!-- ================= Left Main Section ================= -->
+      <div class="main">
+        <!-- ส่วนหลักฝั่งซ้าย (โลโก้ + ข้อความ) -->
+
+        <div class="title">
+          IKEA
+          <div class="r">®</div>
+          <!-- สัญลักษณ์เครื่องหมายการค้า -->
+        </div>
+
+        <div class="message">
+          Go shopping on your local site
+        </div>
+        <!-- ข้อความหลักใต้โลโก้ -->
+
+        <div class="material-symbols-outlined">
+          arrow_downward
+        </div>
+        <!-- ไอคอนลูกศรลง -->
+
+        <div class="goto">Go to</div>
+        <!-- ข้อความนำทาง -->
+
+        <div class="ikea-us">ikea.us</div>
+        <!-- ลิงก์ไปเว็บไซต์หลัก -->
+      </div>
+
+      <!-- ================= Right Sidebar ================= -->
+      <div class="right-bar">
+        <!-- แถบเมนูด้านขวา -->
+
+        <div class="menu1">IKEA Today</div>
+        <div class="menu2">About IKEA</div>
+        <div class="menu3">IKEA Musuem</div>
+        <div class="menu4">IKEA at H22</div>
+        <!-- เมนูย่อย (โครงสร้างคล้ายกัน ต่างแค่ข้อความ) -->
+      </div>
+    </div>
+  </body>
+</html>

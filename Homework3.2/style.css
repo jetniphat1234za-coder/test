@@ -1,0 +1,213 @@
+/* เลือกทุก element บนหน้าเว็บ */
+* {
+  margin: 0; /* ลบ margin เริ่มต้นของ browser */
+  padding: 0; /* ลบ padding เริ่มต้น */
+  box-sizing: border-box; /* ทำให้ width/height รวม padding และ border */
+  color: #41393c; /* กำหนดสีตัวอักษรหลักทั้งเว็บ */
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  /* กำหนดฟอนต์หลัก ถ้าไม่มีตัวแรกจะใช้ตัวถัดไป */
+}
+
+/* กำหนดพื้นหลังของทั้งหน้าเว็บ */
+body {
+  background-color: #f6f2e0; /* สีครีมอ่อน */
+}
+
+/* ===== NAVBAR ===== */
+.nav {
+  display: flex; /* จัด layout แบบ flexbox */
+  justify-content: space-between; /* ดันซ้าย-ขวาให้ห่างกัน */
+  align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  /* ใส่เงาด้านล่างให้ navbar ดูลอย */
+  font-size: 2rem; /* ขนาดตัวอักษรใหญ่ */
+  border-bottom: #b6a29c 3px solid; /* เส้นขอบล่าง */
+}
+
+/* ฝั่งซ้ายของ navbar */
+.left {
+  display: flex; /* จัดแนวนอน */
+  align-items: center; /* จัดกึ่งกลางแนวตั้ง */
+  font-weight: 700; /* ตัวหนา */
+}
+
+/* ปุ่ม burger menu (มือถือ) */
+.burger {
+  display: none; /* ซ่อนไว้ก่อน (จะแสดงใน responsive) */
+}
+
+/* เส้นแต่ละเส้นของ burger */
+.line {
+  width: 1.3em; /* ความกว้าง */
+  height: 4px; /* ความสูง */
+  background-color: black; /* สีดำ */
+  border-radius: 2em; /* ทำให้มุมโค้ง */
+  margin: 4px 1em; /* เว้นระยะรอบ ๆ */
+}
+
+/* โลโก้ */
+.logo {
+  margin: 0.6em 1em; /* เว้นระยะรอบรูป */
+}
+
+/* เมนูฝั่งขวา */
+.right span {
+  margin-right: 1em; /* เว้นระยะด้านขวา */
+  font-weight: 600; /* ตัวหนากลาง */
+}
+
+/* ===== HERO SECTION ===== */
+section {
+  margin: 0.5em 1em; /* เว้นขอบรอบ section */
+  height: 45vh; /* ความสูง 45% ของหน้าจอ */
+  width: auto; /* กว้างอัตโนมัติ */
+  border-radius: 1em; /* ทำมุมโค้ง */
+  display: flex; /* ใช้ flex */
+  flex-direction: column; /* เรียงแนวตั้ง */
+  justify-content: center; /* จัดกึ่งกลางแนวตั้ง */
+  align-items: start; /* ชิดซ้าย */
+  background-image: url(https://www.recommend.my/blog/wp-content/uploads/2019/07/1b2b6a5e-84da-4d42-a26e-60c68113d3f6_pasted20image200.jpg);
+  /* ใส่ภาพพื้นหลัง */
+  background-size: cover; /* ขยายภาพเต็มพื้นที่ */
+  background-position: center; /* จัดภาพให้อยู่กลาง */
+}
+
+/* จัด margin ให้ข้อความใน section */
+section p {
+  margin: 0em 2rem; /* เว้นซ้าย-ขวา */
+}
+
+/* ข้อความเล็กบนสุด */
+.top {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  /* ปรับขนาดตามหน้าจอ (Responsive font) */
+  margin-bottom: 0.2em;
+  font-weight: 600;
+  text-shadow: #cb9917 2px 2px 1px;
+  /* ใส่เงาสีทอง */
+}
+
+/* หัวข้อใหญ่ */
+.head {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 0.5em;
+  font-weight: 700;
+  text-shadow: #cb9917 2px 2px 1px;
+}
+
+/* ข้อความรายละเอียด */
+.context {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  margin-bottom: 0.5em;
+}
+
+/* ปุ่ม Join us */
+.button {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  font-weight: bold;
+  padding: 0.5em 2em; /* พื้นที่ด้านในปุ่ม */
+  border-radius: 2em; /* ทำให้โค้งมน */
+  background-color: #41393c; /* สีพื้นหลังเข้ม */
+  color: white; /* ตัวอักษรสีขาว */
+  cursor: pointer; /* เปลี่ยนเมาส์เป็นรูปมือ */
+}
+
+/* ===== เมนูกลาง ===== */
+.center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5em 20rem; /* เว้นซ้ายขวาเยอะ */
+  border-top: 2px solid #b39f99;
+  border-bottom: 2px solid #b39f99;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+/* ===== รูปภาพ Grid ===== */
+.container {
+  margin: 0.8em 1em;
+  display: grid; /* ใช้ CSS Grid */
+  grid-template-columns: repeat(4, 1fr);
+  /* แบ่ง 4 คอลัมน์เท่ากัน */
+  gap: 0.5em; /* ระยะห่าง */
+}
+
+/* รูปแต่ละรูป */
+.img {
+  width: 100%; /* กว้างเต็มช่อง */
+  object-fit: cover; /* ครอบรูปให้เต็มโดยไม่บิด */
+  height: 25vh; /* สูง 25% ของหน้าจอ */
+  border-radius: 1em;
+  justify-self: center;
+}
+
+/* ===== Footer ===== */
+footer {
+  display: flex;
+  flex-direction: column; /* เรียงแนวตั้ง */
+  align-items: center; /* กึ่งกลาง */
+  border-top: 2px solid #b39f99;
+  margin-top: 2vh;
+}
+
+.topfoot {
+  font-size: clamp(0.7rem, 3vw, 1.5em);
+  font-weight: 700;
+  margin-top: 1vh;
+}
+
+.footline {
+  font-size: clamp(0.6rem, 3vw, 1.2em);
+  margin-top: 0.5vh;
+}
+
+.copy {
+  font-size: clamp(0.7rem, 3vw, 1.5em);
+  font-weight: 700;
+  margin-top: 0.5em;
+}
+
+/* ===== Responsive (มือถือ) ===== */
+@media (max-width: 600px) {
+
+  nav .right {
+    display: none; /* ซ่อนเมนูปกติ */
+  }
+
+  .burger {
+    display: block; /* แสดงปุ่ม 3 ขีด */
+  }
+
+  section {
+    height: 40vh; /* ลดความสูง */
+  }
+
+  .top,
+  .head {
+    text-shadow: none; /* เอาเงาออก */
+  }
+
+  .center {
+    font-size: 1em;
+    padding: 0.5em 4em; /* ลด padding */
+  }
+
+  .s3 {
+    display: none; /* ซ่อน SERVICE3 */
+  }
+
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+    /* จาก 4 คอลัมน์ เหลือ 2 */
+  }
+
+  .img {
+    height: 15vh; /* ลดความสูงรูป */
+  }
+
+  footer {
+    align-items: start; /* ชิดซ้าย */
+    padding-left: 2em;
+  }
+}

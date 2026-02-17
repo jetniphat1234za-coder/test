@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding: 0;
+}
+/* Universal Selector
+   รีเซ็ตค่าเริ่มต้นของทุก element
+   margin:0 ลบระยะห่างรอบนอก
+   padding:0 ลบระยะห่างด้านใน
+   เพื่อให้จัด layout ได้แม่นยำ */
+
+h2{
+    font-size: 4rem;
+}
+/* กำหนดให้ h2 ทุกตัว
+   มีขนาดตัวอักษรใหญ่ (4 เท่าของ font-size พื้นฐาน) */
+
+.banner{
+    position: absolute;
+    top:5%;
+    left:50%;
+    right:50%;
+    transform: translate(-50%,-50%);
+    background: #c0ffee;
+    border:4px solid black;
+    width:fit-content;
+    height:fit-content;
+    text-align: center;
+    padding: 0.5em;
+}
+/* banner
+   position: absolute;
+   วางตำแหน่งอิสระ อ้างอิงจาก parent ที่ใกล้ที่สุด (เช่น .box)
+
+   top:5%; วางห่างจากด้านบน 5%
+   left:50% ทำให้จุดอ้างอิงอยู่กึ่งกลางแนวนอน
+   transform: translate(-50%,-50%);
+   เลื่อนกลับครึ่งหนึ่งของตัวเอง → จัดให้อยู่กึ่งกลางพอดี
+
+   background: #c0ffee; สีพื้นหลัง
+   border:4px solid black; เส้นขอบสีดำ
+   width/height: fit-content; ขนาดพอดีกับเนื้อหา
+   padding: 0.5em; เพิ่มช่องว่างรอบข้อความ */
+
+.button{
+    position: absolute;
+    right:0;
+    top:0;
+    background: #efefef;
+    border:2px solid black;
+    border-radius: 10%;
+    width:1em;
+    height: 1em;
+    text-align: center;
+    padding: 0.5em;
+}
+/* button
+   position: absolute;
+   วางอิสระภายใน box
+
+   top:0; ชิดบนสุด
+   right:0; ชิดขวาสุด
+
+   background สีเทาอ่อน
+   border-radius 10% ทำมุมโค้ง
+   width/height ขนาดเล็ก
+   ใช้เป็นปุ่มปิด (X) */
+
+.box{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background: #3fbf15;
+    width:90%;
+    height:90%;
+}
+/* box
+   เป็น container หลัก
+
+   position: absolute;
+   จัดให้อยู่ตรงกลางหน้าจอ
+
+   top/left: 50% + transform
+   → จัดกึ่งกลางทั้งแนวตั้งและแนวนอน
+
+   background สีเขียว
+   width/height 90% ของหน้าจอ */
+
+.css{
+    color:white;
+    border:3px dotted white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 1;
+    width: fit-content;
+    padding: 1em;
+}
+/* css (ข้อความ "This is css position")
+   position: absolute;
+   วางกลางหน้าจอ
+
+   z-index: 1;
+   ทำให้แสดงอยู่ด้านบน element อื่น
+
+   border เส้นประสีขาว
+   width fit-content + padding
+   กล่องขนาดพอดีกับข้อความ */
+
+.cir1{
+    position: absolute;
+    border-radius: 100%;
+    
+    top: 50%;
+    left: 0;
+    transform: translate(-50%,-50%);
+    width: 15em;
+    height: 15em;
+    background:white;
+    z-index: 1;
+}
+/* cir1
+   วงกลมสีขาว
+
+   border-radius: 100%; ทำให้เป็นวงกลม
+   position: absolute;
+   วางกึ่งกลางแนวตั้งของ box
+   ชิดซ้ายและเลื่อนออกมาครึ่งวง
+
+   z-index: 1;
+   อยู่ด้านหน้าพื้นหลัง */
+
+.cir2{
+    position: absolute;
+    border-radius: 35%;
+    
+    bottom:0;
+    right:0;
+    width: 30em;
+    height: 15em;
+    background:white;
+    z-index: 1;
+}
+/* cir2
+   รูปร่างโค้ง (ไม่กลมสนิท)
+
+   position: absolute;
+   ชิดล่างขวาของหน้าจอ
+
+   width/height ขนาดใหญ่
+   background สีขาว
+   z-index: 1 ทำให้ลอยอยู่ด้านหน้า */

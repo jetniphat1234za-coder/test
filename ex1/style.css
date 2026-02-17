@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+/* * คือ Universal Selector = เลือกทุก element ในหน้าเว็บ
+   margin: 0; ลบระยะห่างด้านนอกเริ่มต้นของทุก element
+   padding: 0; ลบระยะห่างด้านในเริ่มต้น
+   box-sizing: border-box; 
+   ทำให้ width และ height รวม padding + border ไปแล้ว
+   ช่วยคำนวณขนาดกล่องได้ง่ายขึ้น */
+
+div{
+    color: white;
+    border-radius: 0.5em;
+    font-size: 1.2rem;
+    text-align: center;
+}
+/* กำหนด style ให้ div ทุกตัว
+   color: white; สีตัวอักษรเป็นสีขาว
+   border-radius: 0.5em; ทำให้มุมโค้ง
+   font-size: 1.2rem; ขนาดตัวอักษรใหญ่กว่าปกติ
+   text-align: center; จัดข้อความให้อยู่ตรงกลางแนวนอน */
+
+.box1 {
+    position: relative;
+    top: 0em;
+    left: 0em;
+    width: 100px;
+    height: 100px;
+    background: red;
+    line-height: 100px;
+}
+/* box1
+   position: relative;
+   วางตำแหน่งแบบอ้างอิงตำแหน่งเดิมของตัวเอง
+   top / left จะเลื่อนจากตำแหน่งปกติ
+
+   top: 0em; ไม่เลื่อนแนวตั้ง
+   left: 0em; ไม่เลื่อนแนวนอน
+
+   width / height กำหนดขนาด 100x100px
+   background: red; พื้นหลังสีแดง
+   line-height: 100px; 
+   ทำให้เลขอยู่กึ่งกลางแนวตั้ง (เพราะเท่ากับความสูง) */
+
+.box2 {
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    background: blue;
+    line-height: 100px;
+    width: 100px;
+    height: 100px;
+}
+/* box2
+   position: fixed;
+   ตำแหน่งยึดติดกับหน้าจอ (viewport)
+   เลื่อนหน้าเว็บยังไงก็ไม่ขยับ
+
+   top: 0px; ชิดด้านบนสุด
+   right: 0px; ชิดด้านขวาสุด
+
+   background: blue; สีพื้นหลังน้ำเงิน
+   ขนาด 100x100px
+   line-height ทำให้ข้อความอยู่กลางแนวตั้ง */
+
+.box3 {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    background: yellow;
+    line-height: 100px;
+    width: 100px;
+    height: 100px;
+    color: black;
+    border-radius: 0.5em;
+    font-size: 1.2rem;
+    text-align: center;
+}
+/* box3
+   position: absolute;
+   วางตำแหน่งแบบอิสระ
+   จะอ้างอิงจาก parent ที่มี position (ถ้าไม่มี จะอ้างอิงจาก body)
+
+   bottom: 0px; ชิดล่างสุด
+   left: 0px; ชิดซ้ายสุด
+
+   background: yellow; พื้นหลังสีเหลือง
+   color: black; เปลี่ยนตัวอักษรเป็นสีดำ (เพราะพื้นหลังเหลือง)
+   ขนาด 100x100px
+   line-height + text-align ทำให้ข้อความอยู่กลาง */
+
+.box4 {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    background: green;
+    line-height: 100px;
+    width: 100px;
+    height: 100px;
+}
+/* box4
+   position: absolute;
+   วางตำแหน่งอิสระเหมือน box3
+
+   bottom: 0px; ชิดล่างสุด
+   right: 0px; ชิดขวาสุด
+
+   background: green; สีพื้นหลังเขียว
+   ขนาด 100x100px
+   line-height ทำให้ข้อความอยู่กึ่งกลางแนวตั้ง */

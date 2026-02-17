@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+div{
+    color: white;
+    border-radius: 0.5em;
+    font-size: 1.2rem;
+    text-align: center;
+ }
+
+ body {
+    height: 2000px;
+    border: 2px;
+ }
+
+ nav {
+    background: pink;
+    position: sticky;  
+
+ }
+
+.box1 {
+    position: relative;
+    top: 3em;
+    left: 3em;
+    width: 100px;
+    height: 100px;
+    background: blue;
+    line-height: 100px;
+ } 
+ 
+.box2 {
+    position: absolute;
+
+    top: 4px;
+    right: 4px;
+    background: red;
+    /* z-index: -1; */
+    line-height: 30px;
+ }
+
+ .action_button {
+    position: sticky;
+    top: 90vh;
+    left: 80vw;
+    width: 3em;
+    height: 3em;
+    background: green;
+    border-radius: 100%;
+    font-weight: bolder;
+    color: white;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    line-height: 3em;
+ }

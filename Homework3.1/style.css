@@ -1,0 +1,227 @@
+/* เลือกทุก element ในหน้า */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* กำหนดค่าพื้นฐานของทั้งหน้า */
+body {
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Arial", "Helvetica", sans-serif;
+}
+
+/* โครงสร้าง layout หลัก */
+.container {
+  margin: 0.5vh;
+  display: grid;
+  gap: 0.7em;
+  height: 99vh;
+
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+
+  grid-template-areas:
+    "main main main today"
+    "main main main about"
+    "main main main mu"
+    "main main main h22";
+}
+
+.container div {
+  display: flex;
+}
+
+/* ส่วน main ฝั่งซ้าย */
+.main {
+  grid-area: main;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  background-image: url("https://images.unsplash.com/photo-1694875546238-67cb3596adf1?q=80&w=1336&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+}
+
+/* โลโก้ IKEA */
+.logo {
+  position: relative;
+  font-family: "Arial", "Helvetica", sans-serif;
+  font-weight: 900;
+  color: #ffda1a;
+  font-size: 25em;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  bottom: 50px;
+}
+
+/* เครื่องหมาย ® */
+.trademark {
+  font-size: 0.1em;
+  font-weight: 100;
+  position: absolute;
+  top: 1.5em;
+  right: 1em;
+}
+
+/* กล่องล่างใน main */
+.footer {
+  margin-top: auto;
+  margin-bottom: 5em;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1em;
+  margin-left: 1em;
+}
+
+/* ข้อความ */
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 3px 3px 6px rgba(0, 0, 1, 0.5);
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* ลูกศร */
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-left: 1em;
+  animation: bounce 2s infinite;
+}
+
+/* ปุ่มค้นหา */
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+
+  color: white;
+  border-radius: 8em;
+  height: 60px;
+  width: 420px;
+  background-color: rgba(255, 218, 26, 0.5);
+  font-size: 1.5em;
+  overflow: hidden;
+}
+
+/* ปุ่ม Go */
+.go {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-left: -8em;
+  margin-right: 2em;
+
+  background-color: #ffda1a;
+  height: 80px;
+  width: 110px;
+}
+
+/* ข้อความ ikea */
+.ikea-text {
+  border: 1px solid black;
+  margin-right: 5em;
+  font-size: 1.5em;
+}
+
+/* ข้อความในเมนู */
+p {
+  color: white;
+  font-size: 1.5em;
+  text-shadow: 2px 2px 3px rgb(0, 0, 1);
+  margin: 0.5em;
+  font-weight: bold;
+}
+
+/* เมนูด้านขวาแต่ละช่อง */
+
+.today {
+  grid-area: today;
+  background-image: url("https://plus.unsplash.com/premium_photo-1661632856897-318a7ac39943?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aWtlYXxlbnwwfHwwfHx8MA%3D%3D");
+  background-size: cover;
+  background-position: center;
+}
+
+.about {
+  grid-area: about;
+  background-image: url("https://images.unsplash.com/photo-1630654977907-372a1a173aff?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGlrZWElMjB0b2RheXxlbnwwfHwwfHx8MA%3D%3D");
+  background-size: cover;
+  background-position: center;
+}
+
+.museum {
+  grid-area: mu;
+  background-image: url("https://yuiinlund.wordpress.com/wp-content/uploads/2017/07/dsc_0004.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.H22 {
+  grid-area: h22;
+  background-image: url("https://m3v.se/wp-content/uploads/286299127_5134272889992067_4521282168279853051_n-1024x772.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Animation ลูกศร */
+@keyframes bounce {
+  0%,20%,50%,80%,100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-5px);
+  }
+  60% {
+    transform: translateY(-3px);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+
+  .container {
+    grid-template-areas:
+      "main main main main"
+      "today today today today"
+      "about about about about"
+      "mu mu mu mu"
+      "h22 h22 h22 h22";
+
+    grid-template-rows: 0.7fr auto auto auto;
+  }
+
+  .logo {
+    font-size: 10em;
+    bottom: 10px;
+  }
+
+  .trademark {
+    font-size: 0.2em;
+    top: 0.6em;
+    right: -0.1em;
+  }
+
+  .footer {
+    margin-bottom: 2em;
+    font-size: 0.9em;
+  }
+
+  .go {
+    margin-left: -10em;
+  }
+}

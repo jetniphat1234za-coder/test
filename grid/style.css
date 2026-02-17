@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box; 
+  /* ทำให้ width/height รวม padding และ border ไปแล้ว
+     ช่วยคำนวณขนาดกล่องง่ายขึ้น */
+
+  font-family: sans-serif;
+  /* กำหนดฟอนต์หลักของทั้งหน้าเว็บ */
+}
+
+body {
+  margin: 0;              
+  /* ลบ margin เริ่มต้นของ body */
+
+  padding: 20px;          
+  /* เพิ่มระยะห่างรอบเนื้อหา */
+
+  background: #f2f2f2;    
+  /* สีพื้นหลังเทาอ่อน */
+}
+
+.container {
+  display: grid;          
+  /* เปิดใช้งาน CSS Grid */
+
+  grid-template-columns: 1fr 2fr 2fr 1fr;
+  /* แบ่งเป็น 4 คอลัมน์
+     1fr = 1 ส่วน
+     2fr = 2 ส่วน
+     สัดส่วนจริงคือ 1:2:2:1 */
+
+  grid-template-rows: auto auto 1fr auto;
+  /* แบ่งเป็น 4 แถว
+     auto = สูงตามเนื้อหา
+     1fr = แถวที่กินพื้นที่ที่เหลือ */
+
+  gap: 20px;              
+  /* ระยะห่างระหว่าง grid แต่ละช่อง */
+
+  grid-template-areas:
+    "header  header  header  header"
+    "service service service rightbar"
+    "sidebar body1   body2   rightbar"
+    "sidebar footer  footer  rightbar";
+  /* กำหนดผัง layout แบบตั้งชื่อพื้นที่
+     ทำให้อ่านง่ายเหมือนวาดตาราง */
+
+  max-width: 1200px;      
+  /* จำกัดความกว้างสูงสุด */
+
+  margin: auto;           
+  /* จัด container ให้อยู่กึ่งกลางหน้าจอ */
+
+  min-height: 100vh;      
+  /* ความสูงขั้นต่ำเต็มหน้าจอ */
+
+  text-align: center;     
+  /* จัดข้อความให้อยู่กึ่งกลาง */
+}
+
+/* ========================
+   กำหนดแต่ละส่วนให้ตรงกับ grid-area
+   ======================== */
+
+.header   { grid-area: header; }
+.service  { grid-area: service; }
+.sidebar  { grid-area: sidebar; }
+.body1    { grid-area: body1; }
+.body2    { grid-area: body2; }
+.rightbar { grid-area: rightbar; }
+.footer   { grid-area: footer; }
+/* grid-area เชื่อมชื่อกับ layout
+   ต้องตรงกับชื่อใน grid-template-areas */
+
+/* ========================
+   ตกแต่งกล่องให้เห็นชัด
+   ======================== */
+
+.container > div {
+  background: #fff;             
+  /* พื้นหลังสีขาว */
+
+  border: 2px solid #c97a5a;    
+  /* เส้นขอบสีน้ำตาล */
+
+  border-radius: 20px;          
+  /* มุมโค้ง */
+
+  padding: 20px;                
+  /* ระยะห่างภายใน */
+
+  text-align: center;           
+  /* จัดข้อความกลาง */
+
+  font-weight: bold;            
+  /* ตัวอักษรหนา */
+}
+
+.sidebar {
+    /* text-align: center; */
+    /* บรรทัดนี้ถูก comment ไว้ (ไม่ทำงาน) */
+
+    line-height: 50%;
+    /* ปรับระยะห่างระหว่างบรรทัด (อาจทำให้ตัวอักษรชิดกันมาก) */
+}

@@ -1,0 +1,203 @@
+/* ===== Reset ค่าพื้นฐานทั้งหมด ===== */
+* {
+    margin: 0;                      /* ลบ margin เริ่มต้นของ browser */
+    padding: 0;                     /* ลบ padding เริ่มต้น */
+    box-sizing: border-box;         /* ทำให้ width/height รวม padding + border */
+    font-family: 'Courier New', Courier, monospace;
+    /* กำหนดฟอนต์หลักของเว็บ */
+}
+
+
+/* ===== Navbar ===== */
+nav {
+    display: flex;                 /* ใช้ Flexbox จัด layout */
+    justify-content: space-between;/* ดันซ้าย-ขวาให้ห่างกัน */
+    align-items: center;           /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+    padding: 0.5em 2em;            /* เว้นระยะด้านใน */
+    background-color: #f5f5f5;     /* สีพื้นหลัง */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    /* เงาเล็กน้อยให้ navbar ดูลอย */
+    position: relative;            /* ใช้อ้างอิงตำแหน่งเมนู dropdown */
+}
+
+/* โลโก้ */
+.logo {
+    margin: 0.5em 0;               /* เว้นระยะบน-ล่าง */
+}
+
+/* กลุ่มเมนูด้านขวา */
+.right {
+    font-size: 1.2rem;             /* ขนาดตัวอักษรเมนู */
+    display: flex;                 /* เรียงเมนูแนวนอน */
+    gap: 1.5em;                    /* ระยะห่างระหว่างเมนู */
+}
+
+/* เมนูแต่ละตัว */
+.right span {
+    cursor: pointer;               /* เปลี่ยนเมาส์เป็นรูปมือ */
+    transition: color 0.3s ease;   /* ทำ animation ตอนเปลี่ยนสี */
+}
+
+/* เอฟเฟกต์ hover เมนู */
+.right span:hover {
+    color: #ff6b6b;                /* เปลี่ยนสีเมื่อชี้เมาส์ */
+}
+
+
+/* ===== Hamburger Menu ===== */
+.hamburger {
+    display: flex;                 /* ใช้ Flexbox */
+    flex-direction: column;        /* เรียงเส้นเป็นแนวตั้ง */
+    cursor: pointer;               /* เปลี่ยนเมาส์เป็นมือ */
+    gap: 6px;                      /* ระยะห่างระหว่างเส้น */
+}
+
+/* เส้นแต่ละเส้นของ hamburger */
+.hamburger span {
+    width: 25px;                   /* ความกว้างเส้น */
+    height: 3px;                   /* ความสูงเส้น */
+    background-color: black;       /* สีเส้น */
+    border-radius: 2px;            /* มุมโค้ง */
+    transition: all 0.3s ease;     /* animation ตอนเปลี่ยนรูป */
+}
+
+/* เมื่อ hamburger ถูกกด (active) เส้นที่ 1 */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+    /* หมุน + ขยับ เป็นรูปกากบาท */
+}
+
+/* เส้นกลางหายไป */
+.hamburger.active span:nth-child(2) {
+    opacity: 0;                    /* ซ่อนเส้น */
+}
+
+/* เส้นที่ 3 */
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+}
+
+
+/* ===== Section ข้อความ ===== */
+section {
+    font-size: clamp(1rem, 2.5vw, 2rem);
+    /* ปรับขนาดตัวอักษรตามขนาดหน้าจอ */
+    margin: 2em 4em;               /* เว้นขอบรอบ section */
+    border: 2px solid black;       /* เส้นขอบ */
+    border-radius: 1em;            /* มุมโค้ง */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    /* เงาข้อความ */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* เงากล่อง */
+}
+
+
+/* ===== Container ของ Card ===== */
+.container {
+    margin: 1em 2em;               /* เว้นขอบ */
+
+    display: grid;                 /* ใช้ CSS Grid */
+    grid-template-columns: repeat(auto-fit, minmax(20em, 1fr));
+    /* สร้างคอลัมน์อัตโนมัติ ตามขนาดหน้าจอ */
+    gap: 2em;                      /* ระยะห่างระหว่าง card */
+}
+
+
+/* ===== Card ===== */
+.card {
+    border: 2px solid black;       /* เส้นขอบ card */
+    max-width: 20em;               /* กำหนดความกว้างสูงสุด */
+    border-radius: 1em;            /* มุมโค้ง */
+    margin: 0 auto;                /* จัด card ให้อยู่กลาง */
+}
+
+/* เอฟเฟกต์ hover card */
+.card:hover {
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    /* เงาเพิ่ม */
+    transform: scale(1.05);
+    /* ขยายเล็กน้อย */
+    transition: all 0.3s ease-in-out;
+}
+
+/* รูปใน card */
+.card img {
+    width: 100%;                   /* กว้างเต็ม card */
+}
+
+/* หัวข้อ card */
+.card h1 {
+    font-size: 1.2rem;             /* ขนาดตัวอักษร */
+    padding: 0.5em;                /* เว้นด้านใน */
+    text-align: center;            /* จัดกลาง */
+    text-shadow: 1px 1px 2px black;
+}
+
+/* เนื้อหาใน card */
+.card div {
+    padding: 0.5em 1em;            /* เว้นระยะด้านใน */
+}
+
+
+/* ===== Footer ===== */
+footer {
+    padding: 1em;                  /* เว้นด้านใน */
+    font-weight: 600;              /* ตัวหนา */
+    background: grey;              /* สีพื้นหลัง */
+}
+
+
+/* ===== Responsive (มือถือ) ===== */
+@media only screen and (max-width: 600px) {
+
+    .box {
+        background-color: lightskyblue;
+        /* (ถ้ามี class box) เปลี่ยนสีในมือถือ */
+    }
+
+    .hamburger {
+        display: flex;             /* แสดง hamburger */
+    }
+
+    .right {
+        display: none;             /* ซ่อนเมนูปกติ */
+        position: absolute;        /* ลอยทับเนื้อหา */
+        top: 70px;                 /* ต่ำจาก navbar */
+        left: 0;
+        right: 0;
+        flex-direction: column;    /* เรียงเมนูแนวตั้ง */
+        background-color: #f5f5f5;
+        padding: 1em;
+        gap: 1em;
+        border-bottom: 2px solid #ddd;
+        z-index: 100;              /* ให้อยู่หน้าสุด */
+    }
+
+    /* เมื่อเมนูถูกเปิด */
+    .right.active {
+        display: flex;             /* แสดงเมนู */
+    }
+
+    .right span {
+        padding: 0.5em;
+        text-align: left;
+    }
+
+    section {
+        margin: 1em 1em;           /* ลด margin */
+        font-size: 1rem;           /* ลดขนาดตัวอักษร */
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        /* จากหลายคอลัมน์ เหลือ 1 คอลัมน์ */
+    }
+
+    .card {
+        max-width: 100%;           /* card กว้างเต็มจอ */
+    }
+
+    footer {
+        text-align: center;        /* จัดข้อความกลาง */
+    }
+}

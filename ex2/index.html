@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- ประกาศชนิดเอกสารเป็น HTML5 -->
+
+<html lang="en">
+<!-- แท็กหลักของเอกสาร HTML
+     lang="en" ระบุว่าภาษาหลักเป็นภาษาอังกฤษ -->
+
+<head>
+  <!-- ส่วนกำหนดข้อมูลพื้นฐานของหน้าเว็บ -->
+
+  <meta charset="UTF-8" />
+  <!-- กำหนดชุดอักขระเป็น UTF-8
+       เพื่อรองรับภาษาไทยและอักขระพิเศษ -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ทำให้เว็บรองรับการแสดงผลบนมือถือ (Responsive)
+       width=device-width = ความกว้างเท่าหน้าจออุปกรณ์
+       initial-scale=1.0 = ซูมเริ่มต้น 100% -->
+
+  <title>Document</title>
+  <!-- ชื่อหน้าเว็บที่แสดงบนแท็บเบราว์เซอร์ -->
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- เชื่อมไฟล์ CSS ภายนอกชื่อ style.css
+       ใช้สำหรับจัดตำแหน่งและตกแต่งองค์ประกอบ -->
+</head>
+
+<body>
+  <!-- ส่วนเนื้อหาที่แสดงผลบนหน้าเว็บ -->
+
+  <div class="cir2"></div>
+  <!-- div วงกลมที่ 2 (cir = circle)
+       ใช้ตกแต่งหน้าเว็บ เช่น ฉากหลังหรือองค์ประกอบลอย
+       มักใช้กับ position: fixed / absolute -->
+
+  <h2 class="css">This is css position</h2>
+  <!-- หัวข้อระดับ h2
+       class="css" ใช้กำหนด style หรือ position ผ่าน CSS
+       แสดงข้อความอธิบายเรื่อง CSS Position -->
+
+  <div class="box">
+    <!-- กล่องหลัก (container)
+         มักกำหนด position: relative
+         เพื่อให้ element ด้านในใช้ position: absolute อ้างอิงได้ -->
+
+    <div class="cir1"></div>
+    <!-- วงกลมที่ 1
+         เป็นองค์ประกอบตกแต่งภายใน box -->
+
+    <h2 class="banner">Banner</h2>
+    <!-- ข้อความ Banner
+         ใช้เป็นหัวเรื่องหรือป้ายแสดงข้อความ
+         มักจัดตำแหน่งซ้อนทับด้วย CSS -->
+
+    <div class="button">
+      <!-- กล่องปุ่ม -->
+
+      <a href="#root">X</a>
+      <!-- ลิงก์คลิกได้
+           ตัว X มักใช้แทนปุ่มปิด (Close)
+           href="#root" ลิงก์ไปยังตำแหน่ง id="root" ในหน้า -->
+    </div>
+
+  </div>
+</body>
+</html>
